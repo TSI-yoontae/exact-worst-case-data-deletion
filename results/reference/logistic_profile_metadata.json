@@ -1,0 +1,32 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "psutil": "7.2.2",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "logical_cpu_count": 9,
+  "affinity_cpu_count": 9,
+  "physical_memory_bytes": 10451427328,
+  "available_memory_bytes_before": 9092362240,
+  "thread_settings": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "seed": 30260730,
+  "root_solver": "SciPy brentq with original one-sided geometric bracket, initial step 1, doubling, at most 100 expansion iterations",
+  "full_fit_xtol": 1e-11,
+  "full_fit_rtol": 1e-11,
+  "envelope_xtol": 1e-09,
+  "envelope_rtol": 1e-09,
+  "brent_maxiter": 200,
+  "timing_scope": "generation allocates x, eta, y and offset; full fit solves the all-row score; solve times only score-envelope bracket and Brent iterations including score and top-k selection. No deleted-set recovery. Diagnostic residual is evaluated after timing and excluded from evaluation counts.",
+  "memory_scope": "resource.getrusage(RUSAGE_SELF).ru_maxrss captured immediately after the timed endpoint solve, Linux KiB converted to MiB. High-water mark for the whole fresh worker through solve, including imports, generation and full fit. Stage RSS snapshots are current resident sizes, not stage-specific peaks.",
+  "relationship_to_original": "Imports original osif_core.py ScalarMModel and solve_score_root without changes. Matches experiment_scalability.py generation including model validation and benchmark_full score/selection/root rules, while separating stages and counting only timed envelope calls. New environment measurements; not reproduction of the old 1.49-second timing.",
+  "code_sha256": {
+    "model/osif_core.py": "01367cb07964ccdf1ab030b65a39dd52e61935df1ebd3fd16740f005e3e9fd49",
+    "experiments/tasks/experiment_scalability.py": "d455a6651ba1f053fad4ff374b167139ace0633f9dd8d9aff14cd277d02a9b62"
+  }
+}

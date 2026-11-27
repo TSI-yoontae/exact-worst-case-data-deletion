@@ -1,0 +1,107 @@
+{
+  "scope": "Floating-point reference only; evaluated signs are not certified interval bounds. No historical experiment was changed or rerun.",
+  "parameters": {
+    "theta0": 0.0,
+    "h0": 0.125,
+    "gamma": 2.0,
+    "B": 4.0,
+    "eta": 0.25,
+    "epsilon_theta": 1e-12,
+    "epsilon_G": 1e-10
+  },
+  "cap_parameters": {
+    "theta0": 0.0,
+    "h0": 1.0,
+    "gamma": 2.0,
+    "B": 100000000.0,
+    "eta": 0.25,
+    "epsilon_theta": 1e-12,
+    "epsilon_G": 1e-10
+  },
+  "rounding_parameters": {
+    "theta0": 1e+16,
+    "h0": 2.0,
+    "gamma": 2.0,
+    "B": 2.0,
+    "eta": 0.25,
+    "epsilon_theta": 1e-12,
+    "epsilon_G": 1e-10
+  },
+  "cases": {
+    "flat_zero_interval_infimum_minus_one": {
+      "status": "converged_width",
+      "lower": -1.0000000000009095,
+      "upper": -1.0,
+      "midpoint": -1.0000000000004547,
+      "width": 9.094947017729282e-13,
+      "left_value": -9.094947017729282e-13,
+      "right_value": 0.0,
+      "residual": -4.547473508864641e-13,
+      "residual_within_tolerance": true,
+      "evals": 53,
+      "derivative_evals": 42,
+      "iterations": 42
+    },
+    "discontinuous_jump_infimum_point_three": {
+      "status": "converged_width",
+      "lower": 0.2999999999992724,
+      "upper": 0.3000000000001819,
+      "midpoint": 0.29999999999972715,
+      "width": 9.094947017729282e-13,
+      "left_value": -1.0,
+      "right_value": 1.0,
+      "residual": -1.0,
+      "residual_within_tolerance": false,
+      "evals": 47,
+      "derivative_evals": 0,
+      "iterations": 40
+    },
+    "finite_root_beyond_search_cap": {
+      "status": "unresolved_bracket_cap",
+      "lower": -100000000.0,
+      "upper": 100000000.0,
+      "midpoint": 0.0,
+      "width": 200000000.0,
+      "left_value": -1100000000.0,
+      "right_value": -900000000.0,
+      "residual": -1000000000.0,
+      "residual_within_tolerance": false,
+      "evals": 57,
+      "derivative_evals": 0,
+      "iterations": 0
+    },
+    "tiny_predictor_opposing_labels": {
+      "status": "finite_unique",
+      "generalized_root": null,
+      "reason": "Nonzero observations contribute to both opposing score tails",
+      "retained_n": 2,
+      "ridge": 0.0,
+      "positive_tail_present": true,
+      "negative_tail_present": true
+    },
+    "tiny_predictor_compatible_labels": {
+      "status": "positive_infinite",
+      "generalized_root": "+infinity",
+      "reason": "Every nonzero observation is compatible with positive separation",
+      "retained_n": 2,
+      "ridge": 0.0,
+      "positive_tail_present": false,
+      "negative_tail_present": true
+    },
+    "precision_stagnation_below_requested_width": {
+      "status": "unresolved_rounding",
+      "lower": 9999999999999998.0,
+      "upper": 1e+16,
+      "midpoint": 1e+16,
+      "width": 2.0,
+      "left_value": -2.0,
+      "right_value": 0.0,
+      "residual": 0.0,
+      "residual_within_tolerance": true,
+      "evals": 4,
+      "derivative_evals": 0,
+      "iterations": 1
+    }
+  },
+  "all_checks_passed": true
+}

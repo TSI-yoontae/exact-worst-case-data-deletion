@@ -1,0 +1,17 @@
+{
+  "n": 10000000,
+  "repetitions": 3,
+  "median_generation_seconds": 0.3058451190008782,
+  "median_full_fit_seconds": 1.1731697969999004,
+  "median_solve_seconds": 2.236526753000362,
+  "min_solve_seconds": 2.1166650369996205,
+  "max_solve_seconds": 2.3347501030002604,
+  "max_peak_worker_rss_mib": 373.09765625,
+  "timed_envelope_evaluations": [
+    10,
+    10,
+    10
+  ],
+  "max_abs_residual": 6.104892236180604e-08,
+  "endpoint_range": 0.0
+}

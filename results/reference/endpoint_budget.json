@@ -1,0 +1,38 @@
+{
+  "sample_size": 10000000,
+  "deletion_count": 100000,
+  "endpoint": "upper",
+  "input_csv": "results/reference/logistic_profile_runs.csv",
+  "input_sha256": "2628476db8a7ea580932918e5412748d968f626469306866b84f3c29805158fd",
+  "scope": "Three archived fresh-worker runs at deletion fraction 0.01. This summary aggregates existing per-run measurements. It adds no benchmark runs.",
+  "aggregation": "Within each run, combined_seconds = generation_seconds + full_fit_seconds + solve_seconds. The reported combined time is the median of the three within-run sums. All timed envelope evaluations are included in solve_seconds.",
+  "exclusions": "Process launch, interpreter imports, time outside the three stage timers, the final residual evaluation and deleted-set diagnostics.",
+  "runs": [
+    {
+      "run": 1,
+      "generation_seconds": 0.3094084579997798,
+      "full_fit_seconds": 1.2013739179992626,
+      "solve_seconds": 2.236526753000362,
+      "combined_seconds": 3.7473091289994045,
+      "timed_envelope_evaluations": 10
+    },
+    {
+      "run": 2,
+      "generation_seconds": 0.3058451190008782,
+      "full_fit_seconds": 1.1716311079999286,
+      "solve_seconds": 2.3347501030002604,
+      "combined_seconds": 3.8122263300010673,
+      "timed_envelope_evaluations": 10
+    },
+    {
+      "run": 3,
+      "generation_seconds": 0.2932207120002204,
+      "full_fit_seconds": 1.1731697969999004,
+      "solve_seconds": 2.1166650369996205,
+      "combined_seconds": 3.5830555459997413,
+      "timed_envelope_evaluations": 10
+    }
+  ],
+  "median_upper_solve_seconds": 2.236526753000362,
+  "median_combined_seconds": 3.7473091289994045
+}

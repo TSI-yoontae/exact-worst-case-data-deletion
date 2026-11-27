@@ -1,0 +1,3 @@
+# Preserve the original bytes of checksummed inputs and reference outputs.
+* -text
+*.sh text eol=lf

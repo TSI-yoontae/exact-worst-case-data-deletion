@@ -1,0 +1,19 @@
+{
+  "n": 32561,
+  "full_theta": 0.11639175114045985,
+  "sum_score_at_0": -307.5868601502183,
+  "uncon_first": 359,
+  "quota_first": 384,
+  "uncon_crossing_reversions": 0,
+  "quota_crossing_reversions": 0,
+  "quota_zero_threshold_previous": -0.4621477959909157,
+  "quota_zero_threshold_at384": 0.17217760758444456,
+  "quotas_at384": {
+    "0": 127,
+    "1": 257
+  },
+  "uncon_zero_threshold_previous": -0.3405197236809272,
+  "uncon_zero_threshold_at359": 0.3326623071646395,
+  "uncon_endpoint359": -0.00012972514638911093,
+  "quota_endpoint384": -6.546924759608924e-05
+}

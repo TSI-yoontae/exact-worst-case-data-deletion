@@ -1,0 +1,9 @@
+{
+  "points": 1392,
+  "spearman": 0.9999697200112747,
+  "median_relative_error": 0.0012677825935261543,
+  "p90_relative_error": 0.011993247677415697,
+  "small_alpha_limit": 0.02,
+  "small_alpha_points": 548,
+  "small_alpha_median_relative_error": 0.0006711347330991204
+}

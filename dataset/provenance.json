@@ -1,0 +1,78 @@
+{
+  "source": {
+    "archive_name": "findingMIS.zip",
+    "sha256": "709e4cc89b528c7c3352b695f87afe8e8840adc13d43d6a453a1e798d1b7247e",
+    "member_prefix": "findingMIS-main/data/"
+  },
+  "archive": {
+    "name": "raw_inputs.zip",
+    "sha256": "2b99b65b19774ce1d1ca0691e37f9d10d316b7af8357ebb7d02c8d0886149eed"
+  },
+  "files": [
+    {
+      "path": "Adult/adult.data",
+      "size_bytes": 3974305,
+      "sha256": "5b00264637dbfec36bdeaab5676b0b309ff9eb788d63554ca0a249491c86603d"
+    },
+    {
+      "path": "Adult/adult.names",
+      "size_bytes": 5229,
+      "sha256": "c248284c0b5de30c9e1958d6cdd168a34a654758b620e68f46aefa83fc0a576a"
+    },
+    {
+      "path": "Adult/adult.test",
+      "size_bytes": 2003153,
+      "sha256": "a2a9044bc167a35b2361efbabec64e89d69ce82d9790d2980119aac5fd7e9c05"
+    },
+    {
+      "path": "Communities/communities.data",
+      "size_bytes": 1102815,
+      "sha256": "09e0b5c07eae24c1efab19b2edee05e160e7f5743b6f31e31eec3d73624da2ea"
+    },
+    {
+      "path": "Communities/communities.names",
+      "size_bytes": 27179,
+      "sha256": "80914f24ab37261fb0fbda7e417cad8001335dadda4a8d702c265601ef8434fc"
+    },
+    {
+      "path": "SparrowsElphick.txt",
+      "size_bytes": 68741,
+      "sha256": "d00b695181ef503af013cc74cc3d2bc59b8b772227ba22bdcec127422b206cb0"
+    },
+    {
+      "path": "housing.csv",
+      "size_bytes": 1423529,
+      "sha256": "8a3727f4cf54ac1a327f69b1d5b4db54c5834ea81c6e4efc0d163300022a685e"
+    },
+    {
+      "path": "martinez.csv",
+      "size_bytes": 1827494,
+      "sha256": "b272d8bc3908d279d88c9922083a585f7816caafafccc1abc1d612dba6129bd4"
+    },
+    {
+      "path": "microcredit.rds",
+      "size_bytes": 75194,
+      "sha256": "7e1ce3b05efcc3d4ca7749dd494bb6030170e79c53840e1582ac41b3c18c86e4"
+    },
+    {
+      "path": "rugged_data.csv",
+      "size_bytes": 50096,
+      "sha256": "feaeaf89a8dd7981a80666ae0599660ae4f0dc3b5540fc4e1b48b17a3b09b551"
+    },
+    {
+      "path": "trust_data.dta",
+      "size_bytes": 6908550,
+      "sha256": "62514aded3a579a6e02f2b995a02ea8f6edeef7897998a65b3354c972c3b8378"
+    },
+    {
+      "path": "tsetse_data.dta",
+      "size_bytes": 89436,
+      "sha256": "d7777c461f60628be587773bccfa536343c973e91b2b4f8350cf89dea1d94784"
+    },
+    {
+      "path": "winequality-red.csv",
+      "size_bytes": 100951,
+      "sha256": "d6a0d9bd24806944818795f22500c46cb6424cbff517aacda36595d3ed9b2daa"
+    }
+  ]
+}
